@@ -27,7 +27,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e24239a098` | Tusen takk! | TEW-suhn tahk! | thank you very much |  |
 | `6ef467a9c8` | Vær så god! | var saw goo! | you're welcome; here you are |  |
 | `e2d1799cb5` | Hva heter du? | vah HAY-tuhr dew? | what's your name? |  |
-| `47a41d2514` | Jeg heter Ingrid. | yay HAY-tuhr ING-gree. | my name is {Lars/Ingrid} |  |
+| `47a41d2514` | Jeg heter Ingrid. | yay HAY-tuhr ING-gree. | my name is Ingrid |  |
 | `7bcf2c6132` | Hyggelig å møte deg! | HÜG-uh-lee aw MÖ-tuh day! | nice to meet you |  |
 | `85814b9653` | Ha det bra! | hah day brah! | goodbye |  |
 | `6dabdd3e23` | Ha det! | hah day! | bye (casual) |  |
@@ -35,7 +35,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bd9dda39ef` | Hei! Hvordan går det? | hay! VOOR-dahn gawr day? | conversation: Hi! How are you? |  |
 | `d12b358a08` | Bare bra, takk. Og med deg? | BAH-ruh brah, tahk. aw may day? | conversation: I'm fine, thanks. And you? |  |
 | `c1e74df668` | Bare bra! Hva heter du? | BAH-ruh brah! vah HAY-tuhr dew? | conversation: Fine, thanks! What's your name? |  |
-| `af5192fe25` | Jeg heter Ingrid. Og du? | yay HAY-tuhr ING-gree. aw dew? | conversation: My name is {Lars/Ingrid}. And yours? |  |
+| `af5192fe25` | Jeg heter Ingrid. Og du? | yay HAY-tuhr ING-gree. aw dew? | conversation: My name is Ingrid. And yours? |  |
 | `5095356239` | Jeg heter Kim. Hyggelig å møte deg! | yay HAY-tuhr kim. HÜG-uh-lee aw MÖ-tuh day! | conversation: My name is Kim. Nice to meet you! |  |
 
 ## Unit 2 · Getting by
@@ -350,7 +350,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `298b3e6dbf` | Hvilken etasje? | VIL-kuhn eh-TAH-shuh? | which floor? |  |
 | `b6a105f3a6` | God kveld. Jeg har en reservasjon. | goo kvel. yay hahr ayn reh-sar-vah-SHOON. | conversation: Good evening. I have a reservation. |  |
 | `5d03ffd4e4` | Hva er navnet? | vah ar NAHV-nuh? | conversation: What's the name? |  |
-| `4ffc441bf6` | Ingrid. Et rom for to netter. | ING-gree. et room for too NET-tuhr. | conversation: {Lars/Ingrid}. A room for two nights. |  |
+| `4ffc441bf6` | Ingrid. Et rom for to netter. | ING-gree. et room for too NET-tuhr. | conversation: Ingrid. A room for two nights. |  |
 | `8f2b5f55a3` | Her er nøkkelen. Rom tolv. | har ar NÖK-kuh-luhn. room tol. | conversation: Here is the key. Room twelve. |  |
 | `ef202a24c1` | Ja. Den begynner klokka sju. | yah. den buh-YIN-uhr KLOK-kah shew. | conversation: Yes. It starts at seven. |  |
 | `34c69768c3` | Og hva er wifi-passordet? | aw vah ar WAI-fai-pahs-oo-ruh? | conversation: And what's the wifi password? |  |
@@ -580,7 +580,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Norwegian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `1bf3012141` | Hei, det er Ingrid. | hay, day ar ING-gree. | hello, this is {Lars/Ingrid} |  |
+| `1bf3012141` | Hei, det er Ingrid. | hay, day ar ING-gree. | hello, this is Ingrid |  |
 | `be229febc4` | Hvem snakker jeg med? | vem SNAHK-kuhr yay may? | who am I speaking to? |  |
 | `e943244531` | Er Kim der? | ar kim dar? | is Kim there? |  |
 | `e72a35a6ee` | Et øyeblikk. | et ÖY-uh-blik. | one moment |  |
