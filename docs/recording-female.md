@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 708 recorded so far.
+For a woman: these are the forms a woman says. 0 of 741 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -893,3 +893,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f5383a08ee` | Det er huset. | day ar HEW-suh. | example for det, -et: It's the house. |  |
 | `ec88ec8a83` | hyggelig | HÜG-uh-lee | name of ♪ (letter) |  |
 | `bb789bd264` | Så hyggelig! | saw HÜG-uh-lee! | example for ♪: How nice! |  |
+
+## Short texts
+
+| File name | Norwegian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d3637a2ad8` | åpent | AW-puhnt | Signs in town: Open |  |
+| `e5da5894d1` | stengt i dag | stengt ee dahg | Signs in town: Closed today |  |
+| `6ee16052e8` | utgang | EWT-gahng | Signs in town: Exit |  |
+| `ee22a778cc` | toalett | TO-ah-luhtt | Signs in town: Toilet |  |
+| `23353094c7` | apotek | AH-po-tuhk | Signs in town: Pharmacy |  |
+| `1c31a60e76` | hei! jeg heter Ingrid. | hay! yay HAY-tuhr ING-gree. | Ingrid introduces herself: Hello! My name is Ingrid. |  |
+| `a2d822d5a6` | jeg bor i Oslo. | yay boor ee OOSH-loo. | Ingrid introduces herself: I live in Oslo. |  |
+| `67d18dc0f7` | jeg er tretti år gammel, og jeg er lærer. | yay ar TRET-tee awr GAHM-uhl, aw yay ar LA-ruhr. | Ingrid introduces herself: I'm thirty, and I'm a teacher. |  |
+| `988f3cf0f2` | jeg er gift, og jeg har to barn. | yay ar yift, aw yay hahr too bahrn. | Ingrid introduces herself: I'm married and I have two children. |  |
+| `7a0d5d897c` | jeg liker musikk. | yay LEE-kuhr mew-SIK. | Ingrid introduces herself: I like music. |  |
+| `20d56ac0ae` | gå på torget, er du snill. | gaw paw TOR-guh, ar dew snill. | A shopping list: Please go to the market. |  |
+| `08d9117315` | vi trenger brød, melk og egg. | vee TRENG-uhr brö, melk aw eg. | A shopping list: We need bread, milk and eggs. |  |
+| `4537ef7f11` | og et kilo tomater. | aw et HYI-lo TO-mah-tuhr. | A shopping list: And a kilo of tomatoes. |  |
+| `fcc60bd7fa` | ikke kjøp fisk: det er for dyrt. | IK-kuh hyöp fisk: day ar for dürt. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `76be42178a` | takk! vi ses i kveld. | tahk! vee says ee kvel. | A shopping list: Thank you! See you this evening. |  |
+| `d741944fa7` | hei! jeg er i Bergen nå. | hay! yay ar ee BAR-guhn naw. | A message from Bergen: Hi! I'm in Bergen now. |  |
+| `6a3520b74d` | jeg er her for første gang, og det er veldig vakkert. | yay ar har for FÖR-stuh gahng, aw day ar VEL-dee VAHK-kuhrt. | A message from Bergen: This is my first time here, and it's very beautiful. |  |
+| `112cce5b73` | i går dro jeg til museet. | ee gawr droo yay til mew-SAY-uh. | A message from Bergen: Yesterday I went to the museum. |  |
+| `9df2a028ca` | maten er veldig god, og den er billig. | MAH-tuhn ar VEL-dee goo, aw den ar BIL-lee. | A message from Bergen: The food is very good, and it's cheap. |  |
+| `420a0f840c` | det skal regne i morgen, så jeg blir på hotellet. | day skahl RAY-nuh ee MAW-uhrn, saw yay blir paw HO-tuhl-luht. | A message from Bergen: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `ec0c19cda1` | jeg savner deg! | yay SAHV-nuhr day! | A message from Bergen: I miss you! |  |
+| `fd678375a7` | hei, vennen! hvordan har du det i dag? | hay, VEN-nuhn! VOOR-dahn hahr dew day ee dahg? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `7aff0519bf` | moren din sier at du har feber. | MOO-ruhn deen SEE-uhr aht dew hahr FAY-buhr. | A message from Grandma: Your mum says you have a fever. |  |
+| `ee4edc7362` | drikk te og sov mye. | drikk tay aw sawv MÜ-uh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `3971ebb254` | ikke gå på jobb i morgen. | IK-kuh gaw paw yob ee MAW-uhrn. | A message from Grandma: Don't go to work tomorrow. |  |
+| `947d85bd38` | jeg ber for deg. | yay bayr for day. | A message from Grandma: I'm praying for you. |  |
+| `c4a62e191e` | god bedring! Gud velsigne deg! | goo BAY-dring! gewd vel-SING-nuh day! | A message from Grandma: Get well soon. God bless you! |  |
+| `0d4e66cc67` | en dag dro Anna til torget. | ayn dahg droo AHN-nah til TOR-guh. | The lost wallet: One day Anna went to the market. |  |
+| `ab3b9083b7` | plutselig sa hun: "hvor er lommeboka mi?" | PLEWT-suh-lee sah hewn: "voor ar LOOM-uh-boo-kah mee?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `8a4471e756` | hun var veldig bekymret. | hewn vahr VEL-dee BE-küm-ruht. | The lost wallet: She was very worried. |  |
+| `a7e5c0b7fa` | en mann sa: "er dette lommeboka di?" | ayn mahnn sah: "ar DET-tuh LOOM-uh-boo-kah di?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `7a0b1a4ad5` | "ja! takk!" sa Anna. | "yah! tahk!" sah AHN-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `aeb6dfdf97` | til slutt var hun glad. "Gud skje lov!" | til slewt vahr hewn glah. "gewd shay lawv!" | The lost wallet: In the end she was happy. “Thank God!” |  |

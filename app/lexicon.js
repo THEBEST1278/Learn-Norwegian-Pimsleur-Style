@@ -570,3 +570,25 @@ return {
   "øyeblikk": L("a moment", ["moment"], "Øye, eye, and blikk, look."),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "utgang": { en: "exit", match: ["exit"] },
+  "toalett": { en: "a toilet", match: ["toilet"] },
+  "apotek": { en: "a pharmacy", match: ["pharmacy"] },
+  "snill": { en: "kind (er du snill: please)", match: [] },
+  "egg": { en: "eggs", match: ["eggs"] },
+  "kilo": { en: "a kilo", match: ["a kilo"] },
+  "tomater": { en: "tomatoes", match: ["tomatoes"] },
+  "kjøp": { en: "buy (ikke kjøp: don't buy)", match: ["buy"] },
+  "første": { en: "first", match: ["first"] },
+  "blir": { en: "stay; become", match: [] },
+  "hotellet": { en: "the hotel", match: ["the hotel"] },
+  "drikk": { en: "drink!", match: ["drink"] },
+  "Anna": { en: "Anna (a name)", match: ["anna"] },
+  "sa": { en: "said", match: ["said"] },
+  "hun": { en: "she", match: ["she"] },
+  "bekymret": { en: "worried", match: ["worried"] },
+  "mann": { en: "a man", match: ["a man"] },
+  "di": { en: "your", match: ["your"] },
+});

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 708 recorded so far.
+For a man: these are the forms a man says. 0 of 724 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -893,3 +893,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f5383a08ee` | Det er huset. | day ar HEW-suh. | example for det, -et: It's the house. |  |
 | `ec88ec8a83` | hyggelig | HÜG-uh-lee | name of ♪ (letter) |  |
 | `bb789bd264` | Så hyggelig! | saw HÜG-uh-lee! | example for ♪: How nice! |  |
+
+## Short texts
+
+| File name | Norwegian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d3637a2ad8` | åpent | AW-puhnt | Signs in town: Open |  |
+| `e5da5894d1` | stengt i dag | stengt ee dahg | Signs in town: Closed today |  |
+| `6ee16052e8` | utgang | EWT-gahng | Signs in town: Exit |  |
+| `ee22a778cc` | toalett | TO-ah-luhtt | Signs in town: Toilet |  |
+| `23353094c7` | apotek | AH-po-tuhk | Signs in town: Pharmacy |  |
+| `dc4133c007` | hei! unnskyld, jeg er sent ute. | hay! EWN-shül, yay ar saynt EW-tuh. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `7e8472702f` | det regner mye. | day RAY-nuhr MÜ-uh. | A friend who's late: It's raining a lot. |  |
+| `1c5d0b0ebd` | jeg er på bussen. | yay ar paw BEWS-suhn. | A friend who's late: I'm on the bus. |  |
+| `39d294fba7` | jeg er på kafeen om ti minutter. | yay ar paw kah-FAY-uhn om tee mi-NEWT-tuhr. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `98bd371bd0` | jeg er veldig sulten! vi ses! | yay ar VEL-dee SEWL-tuhn! vee says! | A friend who's late: I'm very hungry! See you soon! |  |
+| `0d4e66cc67` | en dag dro Anna til torget. | ayn dahg droo AHN-nah til TOR-guh. | The lost wallet: One day Anna went to the market. |  |
+| `ab3b9083b7` | plutselig sa hun: "hvor er lommeboka mi?" | PLEWT-suh-lee sah hewn: "voor ar LOOM-uh-boo-kah mee?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `8a4471e756` | hun var veldig bekymret. | hewn vahr VEL-dee BE-küm-ruht. | The lost wallet: She was very worried. |  |
+| `a7e5c0b7fa` | en mann sa: "er dette lommeboka di?" | ayn mahnn sah: "ar DET-tuh LOOM-uh-boo-kah di?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `7a0b1a4ad5` | "ja! takk!" sa Anna. | "yah! tahk!" sah AHN-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `aeb6dfdf97` | til slutt var hun glad. "Gud skje lov!" | til slewt vahr hewn glah. "gewd shay lawv!" | The lost wallet: In the end she was happy. “Thank God!” |  |
